@@ -1,0 +1,79 @@
+{
+  "categories": [
+    {
+      "name": "Food & Dining",
+      "color": "#F97316",
+      "icon": "UtensilsCrossed",
+      "id": 1
+    },
+    {
+      "name": "Transport",
+      "color": "#3B82F6",
+      "icon": "Car",
+      "id": 2
+    },
+    {
+      "name": "Shopping",
+      "color": "#A855F7",
+      "icon": "ShoppingBag",
+      "id": 3
+    },
+    {
+      "name": "Entertainment",
+      "color": "#EC4899",
+      "icon": "Tv",
+      "id": 4
+    },
+    {
+      "name": "Health",
+      "color": "#10B981",
+      "icon": "HeartPulse",
+      "id": 5
+    },
+    {
+      "name": "Utilities",
+      "color": "#F59E0B",
+      "icon": "Zap",
+      "id": 6
+    },
+    {
+      "name": "Rent & Housing",
+      "color": "#6366F1",
+      "icon": "Home",
+      "id": 7
+    },
+    {
+      "name": "Education",
+      "color": "#14B8A6",
+      "icon": "GraduationCap",
+      "id": 8
+    },
+    {
+      "name": "Travel",
+      "color": "#EF4444",
+      "icon": "Plane",
+      "id": 9
+    },
+    {
+      "name": "Other",
+      "color": "#6B7280",
+      "icon": "MoreHorizontal",
+      "id": 10
+    }
+  ],
+  "expenses": [],
+  "settings": [
+    {
+      "key": "currency",
+      "value": "₹"
+    },
+    {
+      "key": "theme",
+      "value": "light"
+    }
+  ],
+  "counters": {
+    "categoryid": 10,
+    "expenseid": 0
+  }
+}
